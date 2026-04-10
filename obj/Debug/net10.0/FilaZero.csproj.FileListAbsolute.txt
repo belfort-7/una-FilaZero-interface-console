@@ -1,0 +1,14 @@
+/home/zero/Documents/Faculdade/3Semestre/iuhc/dev/dotnet/labs/FilaZero/bin/Debug/net10.0/FilaZero
+/home/zero/Documents/Faculdade/3Semestre/iuhc/dev/dotnet/labs/FilaZero/bin/Debug/net10.0/FilaZero.deps.json
+/home/zero/Documents/Faculdade/3Semestre/iuhc/dev/dotnet/labs/FilaZero/bin/Debug/net10.0/FilaZero.runtimeconfig.json
+/home/zero/Documents/Faculdade/3Semestre/iuhc/dev/dotnet/labs/FilaZero/bin/Debug/net10.0/FilaZero.dll
+/home/zero/Documents/Faculdade/3Semestre/iuhc/dev/dotnet/labs/FilaZero/bin/Debug/net10.0/FilaZero.pdb
+/home/zero/Documents/Faculdade/3Semestre/iuhc/dev/dotnet/labs/FilaZero/obj/Debug/net10.0/FilaZero.GeneratedMSBuildEditorConfig.editorconfig
+/home/zero/Documents/Faculdade/3Semestre/iuhc/dev/dotnet/labs/FilaZero/obj/Debug/net10.0/FilaZero.AssemblyInfoInputs.cache
+/home/zero/Documents/Faculdade/3Semestre/iuhc/dev/dotnet/labs/FilaZero/obj/Debug/net10.0/FilaZero.AssemblyInfo.cs
+/home/zero/Documents/Faculdade/3Semestre/iuhc/dev/dotnet/labs/FilaZero/obj/Debug/net10.0/FilaZero.csproj.CoreCompileInputs.cache
+/home/zero/Documents/Faculdade/3Semestre/iuhc/dev/dotnet/labs/FilaZero/obj/Debug/net10.0/FilaZero.dll
+/home/zero/Documents/Faculdade/3Semestre/iuhc/dev/dotnet/labs/FilaZero/obj/Debug/net10.0/refint/FilaZero.dll
+/home/zero/Documents/Faculdade/3Semestre/iuhc/dev/dotnet/labs/FilaZero/obj/Debug/net10.0/FilaZero.pdb
+/home/zero/Documents/Faculdade/3Semestre/iuhc/dev/dotnet/labs/FilaZero/obj/Debug/net10.0/FilaZero.genruntimeconfig.cache
+/home/zero/Documents/Faculdade/3Semestre/iuhc/dev/dotnet/labs/FilaZero/obj/Debug/net10.0/ref/FilaZero.dll
